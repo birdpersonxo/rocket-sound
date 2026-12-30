@@ -1,0 +1,5 @@
+/target
+
+# Exported sound is too big for git.
+*.wav
+*.partial

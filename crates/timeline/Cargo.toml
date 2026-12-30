@@ -1,0 +1,8 @@
+[package]
+name = "rocket_timeline"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rocket_cinema = { path = "../cinema" }
+rocket_dsp = { path = "../dsp" }

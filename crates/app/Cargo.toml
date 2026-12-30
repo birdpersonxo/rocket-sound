@@ -1,0 +1,21 @@
+[package]
+name = "rocket_app"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = ["visual"]
+# The picture of the rocket. To build without it:
+#   cargo run -p rocket_app --no-default-features
+visual = ["dep:rocket_visual"]
+
+[dependencies]
+rocket_cinema = { path = "../cinema" }
+rocket_dsp = { path = "../dsp" }
+rocket_timeline = { path = "../timeline" }
+rocket_audio = { path = "../audio" }
+rocket_export = { path = "../export" }
+rocket_visual = { path = "../visual", optional = true }
+eframe = { version = "0.38", default-features = false, features = ["accesskit", "default_fonts", "wgpu"] }
+# The "Save as" window.
+rfd = "0.18"

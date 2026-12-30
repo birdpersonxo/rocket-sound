@@ -1,0 +1,7 @@
+[package]
+name = "rocket_export"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rocket_timeline = { path = "../timeline" }

@@ -1,0 +1,9 @@
+[package]
+name = "rocket_audio"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rocket_dsp = { path = "../dsp" }
+rocket_timeline = { path = "../timeline" }
+cpal = "0.18"

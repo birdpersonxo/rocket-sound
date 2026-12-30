@@ -1,0 +1,4 @@
+[package]
+name = "rocket_dsp"
+version.workspace = true
+edition.workspace = true

@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["crates/dsp", "crates/cinema", "crates/timeline", "crates/audio", "crates/export", "crates/visual", "crates/app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+# Audio code is very slow without optimisation, so optimise even in dev builds.
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 3

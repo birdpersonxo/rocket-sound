@@ -1,0 +1,12 @@
+[package]
+name = "rocket_visual"
+version.workspace = true
+edition.workspace = true
+
+# On purpose, this depends on none of the other rocket crates.
+[dependencies]
+egui = { version = "0.38", default-features = false }
+
+[dev-dependencies]
+egui = { version = "0.38", default-features = false, features = ["default_fonts"] }
+egui-wgpu = "0.38"

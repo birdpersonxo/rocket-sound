@@ -1,0 +1,7 @@
+[package]
+name = "rocket_cinema"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+rocket_dsp = { path = "../dsp" }
